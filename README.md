@@ -38,10 +38,6 @@ All while maintaining 100% statistical accuracy.
 ## Contact
 Created by Robert (Merlin) - Making statistics significantly more significant.
 
-## License
-
-MIT
-
 ---
 
 Built by [Robert E. Beckner III (Merlin)](https://rbeckner.com)
