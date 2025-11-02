@@ -38,6 +38,10 @@ All while maintaining 100% statistical accuracy.
 ## Contact
 Created by Robert (Merlin) - Making statistics significantly more significant.
 
+## License
+
+MIT
+
 ---
 
-*"If students remember the joke, they'll remember the concept."*
+Built by [Robert E. Beckner III (Merlin)](https://rbeckner.com)
